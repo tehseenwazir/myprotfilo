@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+   <link rel="stylesheet" href="assets/image/style.css">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer">
+
+
+  <style>
+    body {
+      background-color: black;
+    }
+
+    .home {
+      min-height: 90vh;
+      background: rgb(15, 12, 12);
+      color: white;
+      display: flex;
+      align-items: center;
+    }
+
+    .home h1 span {
+      color: #00d4ff;
+    }
+
+    span {
+      color: #00d4ff;
+    }
+
+    .card {
+      background-color: rgb(3, 24, 24);
+      margin-top: 20px;
+    }
+
+    table {
+      border: white;
+      background-color: black;
+      font-size: 23px;
+    }
+
+    .pulse {
+      /* width: 80px; */
+      /* height: 80px; */
+      /* margin: 50px auto; */
+      background-color: deeppink;
+      border-radius: 10px;
+      animation: pulse 2.5s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0% {
+        transform: scale(0);
+        transform: rotate(0deg);
+      }
+
+      50% {
+        transform: scale(0.1);
+        transform: rotate(120deg);
+      }
+
+      100% {
+        transform: scale(1);
+        transform: rotate(360deg);
+      }
+    }
+
+    .pv {
+      font-size: clamp(10px, 3vw, 35px);
+
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar ">
+    <div class="container-fluid bg-dark pt-2  fs-5">
+      <a class="navbar-brand text-light fs-5 " href="#">
+        <img src="./asset/image/Crowned Tehseen Wazir Neon Emblem.png" style="width:40px;" class=" pulse rounded-pill ">
+        Tehseen Wazir </a>
+      <div>
+        <nav class="navbar   navbar-expand-md bg-dark navbar-dark">
+          <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="collapsibleNavbar">
+              <ul class="navbar-nav">
+                <li class="nav-item">
+                  <a class="nav-link  text-light" href="#homeid">Home</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link  text-light" href="#myservices">Service</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link  text-light" href="#aboutmeid">About me</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link text-light" href="tel:+923554202583">Contact</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+      </div>
+  </nav>
+  <section class="home" id="home" id="homeid">
+    <div class="container fs-2">
+      <div class="row">
+        <div class="col-lg-5 text-center  ">
+          <img src="./asset/image/tehseen.png" alt="" width="100%">
+        </div>
+        <div class="col-lg-7  ">
+          <h3 class="">Hello I,m</h3>
+          <h1 class=" display-3 fw-bold ">
+            Tehseen <span>Wazir</span>
+          </h1>
+          <p class="mt-3">
+            I create beautiful, modern and responsive websites
+            using HTML, CSS and Bootstrap. A Passionate and innovative developer dedicated to crafting immersive digital
+            experiences. wellcome to my online abade.
+          </p>
+          <div class="d-flex  ">
+            <div><a href="tel:+923554202583"  class="btn  btn-light btn-outline-primary  mt-3 rounded-pill m-3 p-2 fs-4">
+                Contact Me
+              </a></div>
+            <div>
+              <a href="https://wa.me/+923408508997" target="_blank"> <span
+                  class="btn btn-light btn-outline-success p-2 mt-3 rounded-pill fs-4 ">whatsapp now <i
+                    class="fab fa-whatsapp"></i></a>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="myservices">
+    <div class="container mt-5">
+      <div class="row">
+        <div class=" pv col-lg-5 col-sm-10  col-md-10 mt-1 pt-2 fs-5 ">
+          <h1 class=" display-4 fw-bold text-light">
+            My <span>Services</span>
+          </h1>
+          <p class=" pv text-light mt-2 fs-3">Greeting,fellow digital explorers! I am Tehseen Wazir, a passionate and
+            innovative developer dedicated to creating
+            immersive digital experiences.wellcome to my online adade</p>
+          <p class=" pv text-light mt-2 fs-3">Greeting, fellow digital expore's! I am Tehseen wazir,passionate and
+            innovative develope</p>
+        </div>
+        <div class="col-lg-7 col-md-10 col-sm-8">
+          <div class="d-flex m-2 p-2">
+            <div class="card card m-2 " style="width: 18rem; ">
+              <img src="./asset/image/front-end-programming.png" class="card-img-top" alt="..." width="30px" height="100px">
+              <div class="card-body">
+                <h5 class="card-title text-light">Frontend Develop</h5>
+                <p class="card-text text-light">I create beautiful and responsive <br>websites using HTML,CSS and<br>
+                  javaScrite</p>
+              </div>
+            </div>
+            <div class="card" style="width: 18rem;">
+              <img src="./asset/image/coding.png" class="card-img-top" alt="..." width="50px" height="150px">
+              <div class="card-body">
+                <h5 class="card-title text-light">backend Develop</h5>
+                <p class="card-text text-light">A Backend Developer manages the <br>server,database, and functionality
+                  <br> a
+                  of a website to make it work <br>smoothly
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="d-flex m-2 p-2">
+            <div class="card  m-2" style="width: 18rem; ">
+              <img src="./asset/image/user-experience.png" class="card-img-top" alt="..." width="50%" height="100px">
+              <div class="card-body">
+                <h5 class="card-title text-light">UL/UX Design</h5>
+                <p class="card-text text-light">Ul and LI are HTML tags used to <br>create organized lists attractive
+                  and<br>
+                  stylish</p>
+              </div>
+            </div>
+            <div class="card" style="width: 18rem;">
+              <img src="./asset/image/web-programming.png" class="card-img-top" alt="..." width="50%" height="100px">
+              <div class="card-body">
+                <h5 class="card-title text-light">project Manegment</h5>
+                <p class="card-text text-light">Project Management is the process<br>of planning, organizing, and <br>
+                  manging tasts
+                  to complete a <br> project successfully and on times.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="aboutmeid">
+    <div class="container pt-5 mt-5">
+      <h3 class="text-center text-light p-2 fs-1 mt-4">More <span>About</span> Me</h3>
+      <p class="text-center text-light p-2 mt-4">Greeting,follow digital explorers! I am Tehseen Wazir. a passionate..
+      </p>
+      <div class="row">
+        <div class="col-lg-6  col-md-10 col-sm-10 text-light fs-4">
+
+          <div><span class="fw-bold m-2">My Education & Learning </span>
+            <p>1- Matriculation - baltistan public schoool & collage</p>
+            <p>2- intermediate - Mid-city collage skardu</p>
+            <p>3- Computer Science - Basic computer knowledge</p>
+            <p>4- web development - frontend development</p>
+            <p>6- HTML - Website Structure</p>
+            <p>7- bootstrub - Responsive Website Design </p>
+            <p>8 - CSS - Website styling </p>
+            <p>9- VS code - Code Editor </p>
+
+          </div>
+        </div>
+        <div class="col-lg-6 col-md-10 col-sm-10 text-light ">
+          <div>
+            <h2><span>My skills</span></h2>
+            <div class="d-flex justify-content-between fs-4 mb-2">
+              <div>figma</div>
+              <div>90%</div>
+            </div>
+            <div class="progress ">
+              <div class="progress-bar bg-primary " style="width: 72% ;"></div>
+            </div>
+            <div class="d-flex justify-content-between fs-4 mb-2">
+              <div>HTML</div>
+              <div>95%</div>
+            </div>
+            <div class="progress ">
+              <div class="progress-bar bg-primary" style="width: 95%;"></div>
+            </div>
+            <div class="d-flex justify-content-between fs-4 mb-2">
+              <div>CSS</div>
+              <div>90%</div>
+            </div>
+            <div class="progress ">
+              <div class="progress-bar bg-primary" style="width: 90%;"></div>
+            </div>
+            <div class="d-flex justify-content-between fs-4 mb-2">
+              <div>BOOTSTRUB</div>
+              <div>75%</div>
+            </div>
+            <div class="progress ">
+              <div class="progress-bar bg-primary" style="width: 75%;"></div>
+            </div>
+            <div class="d-flex justify-content-between fs-4 mb-2">
+              <div>java Script</div>
+              <div>5%</div>
+            </div>
+            <div class="progress ">
+              <div class="progress-bar bg-primary" style="width: 5%;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="container pt-5 mt-5 ">
+      <div class="row text-light p-3 bg-dark">
+        <div class="col-md-3  col-sm-3">
+          <h1>2<sup>+</sup></h1>
+          <h4>your experiense</h4>
+        </div>
+        <div class="col-md-3 col-sm-3">
+          <h1>3 <sup>+</sup></h1>
+          <h4>Project complite</h4>
+        </div>
+        <div class="col-md-3 col-sm-3">
+          <h1>12 <sup>+</sup></h1>
+          <h4>Happy Clients</h4>
+        </div>
+        <div class="col-md-3  col-sm-3">
+          <h1>5<sup>+</sup></h1>
+          <h4>Award winner</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="container mt-5 ">
+      <div class="row pt-5 text-light">
+        <div class="col-lg-4 col-sm-12 col-md-12">
+          <div class="fw-bold h2 "><span>T</span>W </div>
+          <p class="fs-5"> I create beautiful, modern and responsive websites
+            using HTML, CSS and Bootstrap. A Passionate and innovative developer dedicated to crafting immersive digital
+            experiences. wellcome to my online abade. </p>
+          <div>
+            <h3>Address</h3>
+            <p class="fs-4"> address : Gilgit Baltistan ,Pakistan</p>
+
+          </div>
+          <div class="d-flex fs-3">
+            <div class="p-2"><i class="fab fa-whatsapp"></i></div>
+            <div class="p-2"><i class="fab fa-facebook"></i></div>
+            <div class="p-2"><i class="fab fa-instagram"></i></div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-sm-12 col-md-4">
+          <div>
+            <table class="table table-dark table-responsive">
+              <thead class=" ">
+                <tr>
+                  <th>No.</th>
+                  <th>Categroy</th>
+                  <th>Skills</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th>1</th>
+                  <td>Web Development</td>
+                  <td>Website Design</td>
+
+                </tr>
+                <tr>
+                  <th>2</th>
+                  <td>HTML & CSS</td>
+                  <td>Web Structure</td>
+
+                </tr>
+                <tr>
+                  <th>3</th>
+                  <td>Boostrap</td>
+                  <td>Responsive Design</td>
+
+                </tr>
+                <tr>
+                  <th>4</th>
+                  <td>Frontent Development</td>
+                  <td>Frontent coding</td>
+
+                </tr>
+                <tr>
+                  <th>5</th>
+                  <td>programing</td>
+                  <td>C++</td>
+
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="col-lg-4 col-sm-12 col-md-12 fs-5">
+          <h1>Newslettern</h1>
+          <p>Stay updated with my latest projects,
+            wed development tips and creative ideas.
+          </p>
+          <div class="mb-3">
+            <input type="text" class="form-control" placeholder="Enter your name">
+          </div>
+          <div class="mb-3">
+            <input type="email" class="form-control" placeholder="Enter your email address" required>
+          </div>
+          <button type="submit" class="btn subscribe-btn bg-primary w-100">
+            Subscribe Now
+          </button>
+
+          </form>
+
+          <div class="footer-text text-center mb-2">
+            Thank you for visiting my portfolio!
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
